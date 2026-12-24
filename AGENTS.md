@@ -9,7 +9,6 @@ rests on). When `docs/ARCHI.md` exists it is the maintained architecture snapsho
 - **Never modify generated artifacts or business data**: this repo has no generated
   paths — everything is hand-written source. Code changes belong in `Fix-NvContainerSpin.ps1`
   (the core tool) and `easy-tool/` (the non-technical-user wrapper).
-- **Never commit, tag, or push.** The orchestrating agent owns all git ceremony.
 - **Fix semantics are owned by Richard Wilken** (human domain owner): what gets disabled on
   end users' machines, risk/reversibility messaging, and anything that changes what
   `-Mode Fix` or `-Mode Revert` actually touches. Implement only what the plan explicitly
