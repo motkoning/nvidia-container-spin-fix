@@ -42,7 +42,7 @@ nvidia-container-spin-fix/
 ├── evidence.md                 # Investigation record: logs proving spin + shutdown deadlock
 ├── LICENSE                     # MIT
 ├── AGENTS.md                   # Short-form rules for AI agents (invariants, ownership)
-└── docs/                       # TRIP workflow documentation (this file, plans, changelogs…)
+└── docs/                       # Project documentation (this file, plans, changelogs…)
 ```
 
 Duplication note: `Get-NvSessionPluginDir` and the CPU-measurement helper exist in **both** scripts by design — each script must be a self-contained single file a user can download and audit. Behavior changes to these helpers must be applied to both copies.
@@ -67,7 +67,7 @@ There is no build step — the scripts ship as written. The only assembly work i
 
 The README's Download section points at `releases/latest/download/<asset>`, so release asset **names are a stable contract** — renaming them breaks the README of every previously cloned copy and any external links. Step-by-step packaging instructions: §22.
 
-Line endings: `.gitattributes` forces LF only under `.claude/skills/`; the shipped scripts stay with default (CRLF-friendly) handling, which is what Windows tools expect.
+Line endings: The repository has no line-ending rules. The shipped scripts keep default (CRLF-friendly) handling, which is what Windows tools expect.
 
 ## 7. Configuration
 
@@ -264,9 +264,9 @@ Not a performance-sensitive project. The only deliberate timings: CPU sampling c
 
 ## 22. Release Packaging Runbook
 
-Concrete steps for shipping a release (complements §6 and §21; the TRIP-3 release skill owns the git ceremony — this runbook covers the GitHub-release side):
+Concrete steps for shipping a release (complements §6 and §21):
 
-1. **Prerequisite**: the release commit is tagged `vx.y.z` and pushed (TRIP-3 Steps 9–12).
+1. **Prerequisite**: the release commit is tagged `vx.y.z` and pushed.
 2. **Build the zip** — contents of `easy-tool/` at the **top level** of the archive (no nested folder), so "extract anywhere and double-click START-HERE.bat" works. Build it outside the repo (scratch dir); the zip is a release artifact and is never committed:
    ```powershell
    Compress-Archive -Path easy-tool\* -DestinationPath $env:TEMP\NVIDIA-Container-Fix-EasyTool.zip -Force

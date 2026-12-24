@@ -1,3 +1,0 @@
-
-# TRIP skills: scripts/templates must stay LF — Git Bash chokes on CRLF shebangs.
-.claude/skills/** text eol=lf

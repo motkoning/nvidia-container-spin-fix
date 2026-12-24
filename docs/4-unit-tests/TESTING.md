@@ -24,7 +24,7 @@ Caveat: the parse check uses whichever PowerShell engine runs it and accepts PS7
 
 ## Test Organization
 
-No test files. Verification results are recorded as markdown summaries in `docs/4-unit-tests/wa_vx.y.z_test.md` per release (format in `.claude/skills/TRIP-test/SKILL.md`). Any Fix/Revert/worker change must be recorded there as **verified on affected hardware** or **explicitly deferred** — never silently assumed.
+No test files. Verification results are recorded as markdown summaries in `docs/4-unit-tests/wa_vx.y.z_test.md` per release (use `w1_v1.2.0_test.md` as the pattern). Any Fix/Revert/worker change must be recorded there as **verified on affected hardware** or **explicitly deferred** — never silently assumed.
 
 ## Writing Tests
 

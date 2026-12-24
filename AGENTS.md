@@ -11,9 +11,9 @@ rests on). When `docs/ARCHI.md` exists it is the maintained architecture snapsho
   (the core tool) and `easy-tool/` (the non-technical-user wrapper).
 - **Fix semantics are owned by Richard Wilken** (human domain owner): what gets disabled on
   end users' machines, risk/reversibility messaging, and anything that changes what
-  `-Mode Fix` or `-Mode Revert` actually touches. Implement only what the plan explicitly
-  specifies; when something needs a judgment call about end-user safety, flag it in your
-  report instead of deciding.
+  `-Mode Fix` or `-Mode Revert` actually touches. Implement only what Richard asked for
+  or an approved plan specifies; when something needs a judgment call about end-user
+  safety, flag it in your report instead of deciding.
 - Project-specific invariants:
   - Scripts run on **stock Windows PowerShell 5.1** on end users' machines — no PS7-only
     syntax, no modules, no external dependencies, no internet access assumed.
